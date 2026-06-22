@@ -2,7 +2,7 @@
 
 An AI-powered financial risk intelligence system that analyzes publicly traded companies using financial indicators, stock performance, and real-time market sentiment to generate explainable financial risk insights.
 
-Developed for the Goldman Sachs Hackathon.
+
 
 ---
 
@@ -204,4 +204,3 @@ Risk Factors:
 
 ## Author
 Velpuru Nihitha
-Developed as part of the Goldman Sachs Hackathon.
